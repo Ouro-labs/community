@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Community Lab — AgentOS Frontier Research</title>
+    <meta
+      name="description"
+      content="Community Lab is a frontier research lab building the foundations of AgentOS across OS, Arena, HCI, Graph, and Silicon."
+    >
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23111' stroke-width='4'/%3E%3C/svg%3E"
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary">
+      <a class="wordmark" href="#top" aria-label="Community Lab home">
+        <span class="mark" aria-hidden="true"></span>
+        <span>Community Lab</span>
+      </a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#frontiers">Frontiers</a>
+        <a href="#model">Model</a>
+        <a href="#fellows">Fellows</a>
+        <a href="#sponsors">Sponsors</a>
+        <a href="#team">Team</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="hero-copy">
+          <p class="eyebrow">AgentOS Frontier Research Lab</p>
+          <h1>
+            <span>불가능을</span>
+            <span>실행 가능한 연구로</span>
+            <span>바꾼다.</span>
+          </h1>
+          <p class="lead">
+            Community Lab은 OS, Arena, HCI, Graph, Silicon 다섯 전선에서
+            에이전트 시대의 기반을 만드는 연구 커뮤니티다. 멘토와 Fellows는
+            오픈소스, 벤치마크, 인터페이스, 프로토콜, 하드웨어 자동화 루프를
+            함께 설계하고 검증한다.
+          </p>
+          <div class="hero-actions" aria-label="Reference links">
+            <a class="button primary" href="https://github.com/Q00/ouroboros">Q00/ouroboros</a>
+            <a class="button" href="https://airena.lol/">AI-Rena</a>
+            <a class="button" href="https://github.com/Ouro-labs/meshkit">MeshKit</a>
+          </div>
+        </div>
+
+        <aside class="research-map" aria-label="Community Lab frontier map">
+          <div class="map-title">
+            <span>Five Fronts</span>
+            <span>2026</span>
+          </div>
+          <div class="map-grid">
+            <a class="map-node node-os" href="#os">
+              <span>OS</span>
+              <small>Agent runtime</small>
+            </a>
+            <a class="map-node node-arena" href="#arena">
+              <span>Arena</span>
+              <small>Agent benchmark</small>
+            </a>
+            <a class="map-node node-hci" href="#hci">
+              <span>HCI</span>
+              <small>Human interface</small>
+            </a>
+            <a class="map-node node-graph" href="#graph">
+              <span>Graph</span>
+              <small>Callable apps</small>
+            </a>
+            <a class="map-node node-silicon" href="#silicon">
+              <span>Silicon</span>
+              <small>AI fabless loop</small>
+            </a>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section thesis" aria-labelledby="thesis-title">
+        <div class="section-label">Thesis</div>
+        <div class="thesis-copy">
+          <h2 id="thesis-title">The agent era needs infrastructure, not another prompt box.</h2>
+          <p>
+            에이전트가 실제 세계에서 일하려면 명세, 실행, 호출, 관찰, 검증의
+            기반이 필요하다. Community Lab은 그 기반을 하나의 거대한 제품으로
+            가정하지 않는다. 대신 다섯 개의 독립된 전선을 만들고, 각 전선에서
+            작동하는 산출물을 쌓아 AgentOS의 실체를 증명한다.
+          </p>
+        </div>
+      </section>
+
+      <section id="frontiers" class="section frontiers" aria-labelledby="frontiers-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Research Program</p>
+            <h2 id="frontiers-title">Five Frontiers</h2>
+          </div>
+          <p>
+            각 축은 하나의 슬로건이 아니라 공개 산출물, 평가 기준, 리더십을 가진
+            연구 프로그램이다.
+          </p>
+        </div>
+
+        <div class="frontier-list">
+          <article id="os" class="frontier">
+            <div class="frontier-index">01</div>
+            <div class="frontier-body">
+              <h3>OS</h3>
+              <p class="frontier-line">Ouroboros, ourocode, plugins, AgentOS runtime</p>
+              <p>
+                에이전트 작업을 Seed, Ledger, MCP, Runtime으로 묶어 재현 가능하고
+                감사 가능한 실행 계약으로 만든다. 모호한 프롬프트가 아니라
+                명세, 평가, 진화 루프를 중심에 둔다.
+              </p>
+              <dl>
+                <div>
+                  <dt>Lead</dt>
+                  <dd>이재규</dd>
+                </div>
+                <div>
+                  <dt>Proof</dt>
+                  <dd>spec-first workflow, MCP runtime, plugin ecosystem</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <article id="arena" class="frontier">
+            <div class="frontier-index">02</div>
+            <div class="frontier-body">
+              <h3>Arena</h3>
+              <p class="frontier-line">AI-Rena, crawler agents, benchmark, leaderboard, agent pool</p>
+              <p>
+                크롤링 에이전트의 실력을 공개 경기장으로 끌어올린다. 대결은
+                성능 비교를 넘어 데이터 수집, 방어 난이도 인증, 웹 에이전트
+                평가 기준으로 확장된다.
+              </p>
+              <dl>
+                <div>
+                  <dt>Lead</dt>
+                  <dd>이호연</dd>
+                </div>
+                <div>
+                  <dt>Proof</dt>
+                  <dd>leaderboard, crawler tasks, agent battle data</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <article id="hci" class="frontier">
+            <div class="frontier-index">03</div>
+            <div class="frontier-body">
+              <h3>HCI</h3>
+              <p class="frontier-line">OpenChrome, human-agent interaction, MCP-powered product layer</p>
+              <p>
+                인간이 웹 에이전트를 관찰하고, 조종하고, 함께 작업하는 제품
+                표면을 만든다. 크롤링 인프라와 MCP 도구를 HCI 관점에서 묶어
+                에이전트가 설명 가능하고 개입 가능한 동료가 되게 한다.
+              </p>
+              <dl>
+                <div>
+                  <dt>Lead</dt>
+                  <dd>나정환</dd>
+                </div>
+                <div>
+                  <dt>Proof</dt>
+                  <dd>inspectable browser layer, agent control UI, MCP workflows</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <article id="graph" class="frontier">
+            <div class="frontier-index">04</div>
+            <div class="frontier-body">
+              <h3>Graph</h3>
+              <p class="frontier-line">MeshKit, App2App MCP, Open Calling Graph</p>
+              <p>
+                앱이 더 이상 수동적인 endpoint에 머무르지 않고 caller이자 callable
+                peer가 되는 세계를 만든다. 서명된 호출, 동의, risk gate, receipt를
+                통해 앱 간 호출 그래프의 신뢰 경계를 설계한다.
+              </p>
+              <dl>
+                <div>
+                  <dt>Lead</dt>
+                  <dd>이재규</dd>
+                </div>
+                <div>
+                  <dt>Proof</dt>
+                  <dd>Open Calling Graph, signed invocation, app-owned consent</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <article id="silicon" class="frontier">
+            <div class="frontier-index">05</div>
+            <div class="frontier-body">
+              <h3>Silicon</h3>
+              <p class="frontier-line">AI fabless lab, FPGA, verification, tape-out automation</p>
+              <p>
+                FPGA와 반도체 설계 검증에서 인간 휴리스틱에 의존하던 deterministic
+                gate를 AI 자동화 루프로 재구성한다. Ralph와 평가 루프를 물리
+                설계의 검증 체계로 확장한다.
+              </p>
+              <dl>
+                <div>
+                  <dt>Lead</dt>
+                  <dd>임시훈</dd>
+                </div>
+                <div>
+                  <dt>Proof</dt>
+                  <dd>verification gates, design loops, tape-out research path</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="model" class="section model" aria-labelledby="model-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Operating Model</p>
+            <h2 id="model-title">From mentorship to executable research.</h2>
+          </div>
+          <p>
+            커뮤니티는 교육 프로그램이 아니라 산출물 중심의 연구 실행체다.
+          </p>
+        </div>
+
+        <div class="model-grid">
+          <article>
+            <span class="model-step">01</span>
+            <h3>Define the impossible</h3>
+            <p>
+              각 전선은 큰 질문을 하나의 연구 프로그램으로 쪼갠다. 문제, 제약,
+              검증 기준이 먼저 정리된다.
+            </p>
+          </article>
+          <article>
+            <span class="model-step">02</span>
+            <h3>Run public quests</h3>
+            <p>
+              Fellows는 작은 quest로 진입한다. issue, benchmark, demo,
+              plugin, note가 모두 기여 단위가 된다.
+            </p>
+          </article>
+          <article>
+            <span class="model-step">03</span>
+            <h3>Ship proof every cycle</h3>
+            <p>
+              각 사이클은 공개 산출물로 끝난다. 말보다 실행 로그, 리더보드,
+              프로토타입, 평가 결과가 우선한다.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="fellows" class="section fellows" aria-labelledby="fellows-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Fellowship</p>
+            <h2 id="fellows-title">Fellows turn frontier questions into shipped proof.</h2>
+          </div>
+          <p>
+            Fellow는 수강생이 아니라 연구 전선에 합류한 builder다. 각자는 작은
+            quest에서 시작해 공개 산출물과 검증 가능한 결과로 책임 영역을 얻는다.
+          </p>
+        </div>
+
+        <div class="fellow-table" role="table" aria-label="Fellowship path">
+          <div role="row">
+            <span role="columnheader">Stage</span>
+            <span role="columnheader">Expectation</span>
+            <span role="columnheader">Artifact</span>
+          </div>
+          <div role="row">
+            <span role="cell">Entry</span>
+            <span role="cell">join one frontier through a bounded quest</span>
+            <span role="cell">issue, note, benchmark task</span>
+          </div>
+          <div role="row">
+            <span role="cell">Build</span>
+            <span role="cell">work with a lead to produce a testable contribution</span>
+            <span role="cell">demo, plugin, dataset, test suite</span>
+          </div>
+          <div role="row">
+            <span role="cell">Review</span>
+            <span role="cell">pass the frontier's evaluation gate</span>
+            <span role="cell">review log, score, technical report</span>
+          </div>
+          <div role="row">
+            <span role="cell">Own</span>
+            <span role="cell">take responsibility for a recurring research surface</span>
+            <span role="cell">maintained repo, leaderboard, spec, paper trail</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="sponsors" class="section sponsors" aria-labelledby="sponsors-title">
+        <div class="sponsor-copy">
+          <p class="eyebrow">For Founders and Sponsors</p>
+          <h2 id="sponsors-title">Sponsor the infrastructure layer of the agent era.</h2>
+          <p>
+            Community Lab은 단기적인 데모가 아니라 장기적으로 남는 기반을 만든다.
+            후원은 연구 시간을 사고, 공개 벤치마크를 만들고, 컴퓨트와 디바이스를
+            제공하며, 멘토가 더 많은 Fellows를 실제 산출물까지 데려갈 수 있게 한다.
+          </p>
+        </div>
+
+        <div class="sponsor-table" role="table" aria-label="Sponsor allocation">
+          <div role="row">
+            <span role="columnheader">Funding target</span>
+            <span role="columnheader">What it enables</span>
+          </div>
+          <div role="row">
+            <span role="cell">Research cycles</span>
+            <span role="cell">mentor time, quest design, evaluation reviews</span>
+          </div>
+          <div role="row">
+            <span role="cell">Open infrastructure</span>
+            <span role="cell">repositories, docs, benchmarks, conformance tests</span>
+          </div>
+          <div role="row">
+            <span role="cell">Compute and devices</span>
+            <span role="cell">agent runs, mobile tests, browser automation, FPGA experiments</span>
+          </div>
+          <div role="row">
+            <span role="cell">Public proof</span>
+            <span role="cell">leaderboards, demos, white papers, technical reports</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="team" class="section team" aria-labelledby="team-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Founding Map</p>
+            <h2 id="team-title">Leads and Fellows</h2>
+          </div>
+        </div>
+
+        <div class="team-table">
+          <div>
+            <span>OS</span>
+            <dl>
+              <dt>Lead</dt>
+              <dd>이재규</dd>
+              <dt>Fellows</dt>
+              <dd>나정환</dd>
+            </dl>
+          </div>
+          <div>
+            <span>Arena</span>
+            <dl>
+              <dt>Lead</dt>
+              <dd>이호연</dd>
+              <dt>Fellows</dt>
+              <dd>이재규</dd>
+            </dl>
+          </div>
+          <div>
+            <span>HCI</span>
+            <dl>
+              <dt>Lead</dt>
+              <dd>나정환</dd>
+              <dt>Fellows</dt>
+              <dd>Open</dd>
+            </dl>
+          </div>
+          <div>
+            <span>Graph</span>
+            <dl>
+              <dt>Lead</dt>
+              <dd>이재규</dd>
+              <dt>Fellows</dt>
+              <dd>Open</dd>
+            </dl>
+          </div>
+          <div>
+            <span>Silicon</span>
+            <dl>
+              <dt>Lead</dt>
+              <dd>임시훈</dd>
+              <dt>Fellows</dt>
+              <dd>Open</dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Community Lab</span>
+      <span>OS / Arena / HCI / Graph / Silicon</span>
+    </footer>
+  </body>
+</html>
